@@ -1,0 +1,98 @@
+/* ====== IMPORTAÇÃO DA FONTE ====== */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+/* ====== ESTILO GERAL ====== */
+body {
+  font-family: 'Nunito', sans-serif; /* <-- FONTE MUDOU */
+  background: linear-gradient(180deg, #FFF5F9 0%, #FFE4F0 100%); /* <-- COR MUDOU */
+  color: #333; /* <-- COR SUAVIZADA */
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+  max-width: 800px;
+  background: #fff;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== TÍTULOS ====== */
+h1, h2 {
+  text-align: center;
+  color: #D9006C; /* <-- COR MUDOU */
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+/* ====== TEXTAREA ====== */
+textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-size: 1rem;
+  font-family: 'Nunito', sans-serif; /* <-- GARANTE A MESMA FONTE */
+  resize: none;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  border-color: #D9006C; /* <-- COR MUDOU */
+  outline: none;
+  box-shadow: 0 0 5px rgba(217, 0, 108, 0.3); /* <-- COR MUDOU */
+}
+
+/* ====== BOTÕES ====== */
+button {
+  display: block;
+  width: 100%;
+  background-color: #D9006C; /* <-- COR MUDOU */
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700; /* <-- AUMENTEI O PESO PARA A NOVA FONTE */
+  font-family: 'Nunito', sans-serif; /* <-- GARANTE A MESMA FONTE */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #B30059; /* <-- COR MUDOU (MAIS ESCURA) */
+  transform: scale(1.02);
+}
+
+/* ====== SEÇÕES ====== */
+section {
+  margin-top: 30px;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* ====== RODAPÉ ====== */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #888; /* <-- SUAVIZEI A COR */
+}
